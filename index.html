@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Instalación RV - Galaxia</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      
+      <!-- OBJETO 2D: Cielo con imagen de galaxia -->
+      <a-sky src="beautiful-shot-stars-night.jpg" rotation="0 -90 0"></a-sky>
+
+      <!-- OBJETO 2D: Piso con imagen de la Tierra vista desde arriba -->
+      <a-image 
+        src="pexeles-zelch-30596270.jpg" 
+        position="0 -2 -5" 
+        rotation="-90 0 0" 
+        width="40" 
+        height="40">
+      </a-image>
+
+      <!-- OBJETO 3D: Tus planetas de Blender -->
+      <!-- Asegúrate de que el nombre del archivo coincida exactamente (ej. planetas.glb) -->
+      <a-entity 
+        gltf-model="url(PLANETAS.glb)" 
+        position="0 0 -8" 
+        scale="1 1 1">
+      </a-entity>
+
+      <!-- Luces para que los planetas metálicos brillen -->
+      <a-light type="ambient" color="#FFFFFF" intensity="0.5"></a-light>
+      <a-light type="directional" color="#FFFFFF" intensity="1.5" position="2 5 3"></a-light>
+
+      <!-- Cámara y controles de movimiento -->
+      <!-- Posicionada un poco atrás y arriba para ver la escena completa -->
+      <a-entity camera look-controls wasd-controls position="0 1.6 3"></a-entity>
+      
+    </a-scene>
+  </body>
+</html>
