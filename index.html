@@ -8,22 +8,22 @@
   <body>
     <a-scene>
       
-      <!-- CIELO-->
+      <!-- CIELO: Color negro sólido -->
       <a-sky color="#000000"></a-sky>
 
-      <!-- PISO 2D -->
+      <!-- PISO 2D:  -->
       <a-image 
         src="pexels-zelch-30596270.jpg" 
         position="0 -2 -5" 
         rotation="-90 0 0" 
-        width="60" 
-        height="60">
+        width="100" 
+        height="100">
       </a-image>
 
-      <!-- OBJETO 3D -->
+      <!-- OBJETO 3D: Tus planetas -->
       <a-entity 
         gltf-model="url(PLANETAS.compressed.glb)" 
-        position="0 0 -8" 
+        position="0 0 -12" 
         scale="1 1 1">
       </a-entity>
 
@@ -31,8 +31,8 @@
       <a-light type="ambient" color="#FFFFFF" intensity="1.2"></a-light>
       <a-light type="directional" color="#FFFFFF" intensity="1.5" position="2 5 3"></a-light>
 
-      <!-- Cámara -->
-      <a-entity camera look-controls wasd-controls position="0 1.6 3" rotation="0 0 0"></a-entity>
+      <!-- CÁMARA -->
+      <a-entity camera look-controls wasd-controls position="0 2 6" rotation="0 0 0"></a-entity>
       
     </a-scene>
   </body>
