@@ -8,8 +8,16 @@
   <body>
     <a-scene>
       
-      <!-- CIELO: Imagen panorámica 360° de estrellas -->
-      <a-sky src="https://cdn.eso.org/images/screen/eso0932a.jpg" rotation="0 90 0"></a-sky>
+      <!-- CIELO: Color negro profundo -->
+      <a-sky color="#000000"></a-sky>
+
+      <!-- FONDO 2D: Tu imagen de estrellas como telón de fondo -->
+      <a-image 
+        src="pexels-231595513-12205451.jpg" 
+        position="0 5 -20" 
+        width="40" 
+        height="20">
+      </a-image>
 
       <!-- PISO 2D: Tu imagen de la Tierra -->
       <a-image 
@@ -22,7 +30,7 @@
 
       <!-- OBJETO 3D: Tus planetas -->
       <a-entity 
-        gltf-model="url(PLANETAS.compressed.glb)" 
+        gltf-model="url(PLANETAS.glb)" 
         position="0 0 -12" 
         scale="1 1 1">
       </a-entity>
