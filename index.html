@@ -8,10 +8,10 @@
   <body>
     <a-scene>
       
-      <!-- Cielo (Ahora sí, con el .jpg al final) -->
-      <a-sky src="beautiful-shot-stars-night.jpg" rotation="0 -90 0"></a-sky>
+      <!-- CIELO: Usamos una imagen panorámica 360 de estrellas -->
+      <a-sky src="https://cdn.eso.org/images/screen/eso0932a.jpg" rotation="0 -90 0"></a-sky>
 
-      <!-- Piso de la Tierra -->
+      <!-- PISO: Tu imagen de la Tierra vista desde arriba -->
       <a-image 
         src="pexels-zelch-30596270.jpg" 
         position="0 -2 -5" 
@@ -20,19 +20,19 @@
         height="50">
       </a-image>
 
-      <!-- OBJETO 3D: Tus planetas -->
+      <!-- PLANETAS: Tus modelos 3D -->
       <a-entity 
-        gltf-model="url(PLANETAS.compressed.glb)" 
+        gltf-model="url(PLANETAS.glb)" 
         position="0 0 -8" 
         scale="1 1 1">
       </a-entity>
 
-      <!-- Luces -->
-      <a-light type="ambient" color="#FFFFFF" intensity="1"></a-light>
-      <a-light type="directional" color="#FFFFFF" intensity="1" position="2 5 3"></a-light>
+      <!-- LUCES -->
+      <a-light type="ambient" color="#FFFFFF" intensity="1.2"></a-light>
+      <a-light type="directional" color="#FFFFFF" intensity="1.5" position="2 5 3"></a-light>
 
-      <!-- Cámara -->
-      <a-entity camera look-controls wasd-controls position="0 1.6 3"></a-entity>
+      <!-- CÁMARA: Inicia mirando de frente a los planetas -->
+      <a-entity camera look-controls wasd-controls position="0 1.6 3" rotation="0 0 0"></a-entity>
       
     </a-scene>
   </body>
