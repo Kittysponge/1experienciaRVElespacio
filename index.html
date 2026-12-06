@@ -8,30 +8,30 @@
   <body>
     <a-scene>
       
-      <!-- CIELO: Usamos una imagen panorámica 360 de estrellas -->
-      <a-sky src="https://cdn.eso.org/images/screen/eso0932a.jpg" rotation="0 -90 0"></a-sky>
+      <!-- CIELO-->
+      <a-sky color="#000000"></a-sky>
 
-      <!-- PISO: Tu imagen de la Tierra vista desde arriba -->
+      <!-- PISO 2D -->
       <a-image 
         src="pexels-zelch-30596270.jpg" 
         position="0 -2 -5" 
         rotation="-90 0 0" 
-        width="50" 
-        height="50">
+        width="60" 
+        height="60">
       </a-image>
 
-      <!-- PLANETAS: Tus modelos 3D -->
+      <!-- OBJETO 3D -->
       <a-entity 
-        gltf-model="url(PLANETAS.glb)" 
+        gltf-model="url(PLANETAS.compressed.glb)" 
         position="0 0 -8" 
         scale="1 1 1">
       </a-entity>
 
-      <!-- LUCES -->
+      <!-- Luces -->
       <a-light type="ambient" color="#FFFFFF" intensity="1.2"></a-light>
       <a-light type="directional" color="#FFFFFF" intensity="1.5" position="2 5 3"></a-light>
 
-      <!-- CÁMARA: Inicia mirando de frente a los planetas -->
+      <!-- Cámara -->
       <a-entity camera look-controls wasd-controls position="0 1.6 3" rotation="0 0 0"></a-entity>
       
     </a-scene>
