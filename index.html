@@ -8,19 +8,19 @@
   <body>
     <a-scene>
       
-      <!-- OBJETO 2D: Cielo con imagen de galaxia -->
+      <!-- Cielo (Ahora sí, con el .jpg al final) -->
       <a-sky src="beautiful-shot-stars-night.jpg" rotation="0 -90 0"></a-sky>
 
-      <!-- OBJETO 2D: Piso con imagen de la Tierra -->
+      <!-- Piso de la Tierra -->
       <a-image 
-        src="pexeles-zelch-30596270.jpg" 
+        src="pexels-zelch-30596270.jpg" 
         position="0 -2 -5" 
         rotation="-90 0 0" 
         width="50" 
         height="50">
       </a-image>
 
-      <!-- OBJETO 3D: Tus planetas de Blender -->
+      <!-- OBJETO 3D: Tus planetas -->
       <a-entity 
         gltf-model="url(PLANETAS.compressed.glb)" 
         position="0 0 -8" 
@@ -31,7 +31,7 @@
       <a-light type="ambient" color="#FFFFFF" intensity="1"></a-light>
       <a-light type="directional" color="#FFFFFF" intensity="1" position="2 5 3"></a-light>
 
-      <!-- Cámara y controles de movimiento -->
+      <!-- Cámara -->
       <a-entity camera look-controls wasd-controls position="0 1.6 3"></a-entity>
       
     </a-scene>
