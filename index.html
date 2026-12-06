@@ -8,29 +8,28 @@
   <body>
     <a-scene>
       
-      <!-- Fondo oscuro (reemplazo temporal del cielo) -->
-      <a-sky color="#111111"></a-sky>
+      <!-- OBJETO 2D: Cielo con imagen de galaxia -->
+      <a-sky src="beautiful-shot-stars-night.jpg" rotation="0 -90 0"></a-sky>
 
-      <!-- Piso oscuro (reemplazo temporal de la imagen de la Tierra) -->
-      <a-plane 
+      <!-- OBJETO 2D: Piso con imagen de la Tierra -->
+      <a-image 
+        src="pexeles-zelch-30596270.jpg" 
         position="0 -2 -5" 
         rotation="-90 0 0" 
-        width="40" 
-        height="40" 
-        color="#333333">
-      </a-plane>
+        width="50" 
+        height="50">
+      </a-image>
 
       <!-- OBJETO 3D: Tus planetas de Blender -->
-      <!-- Asegúrate de que el nombre coincida exactamente con el archivo en GitHub -->
       <a-entity 
         gltf-model="url(PLANETAS.compressed.glb)" 
         position="0 0 -8" 
         scale="1 1 1">
       </a-entity>
 
-      <!-- Luces: Muy importantes para que los planetas no se vean negros -->
-      <a-light type="ambient" color="#FFFFFF" intensity="1.2"></a-light>
-      <a-light type="directional" color="#FFFFFF" intensity="1.5" position="2 5 3"></a-light>
+      <!-- Luces -->
+      <a-light type="ambient" color="#FFFFFF" intensity="1"></a-light>
+      <a-light type="directional" color="#FFFFFF" intensity="1" position="2 5 3"></a-light>
 
       <!-- Cámara y controles de movimiento -->
       <a-entity camera look-controls wasd-controls position="0 1.6 3"></a-entity>
